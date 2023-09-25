@@ -1,1 +1,0 @@
-Place to explain the Frames fragment
