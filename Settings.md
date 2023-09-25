@@ -19,7 +19,7 @@ Sets the app's language, needing a restart to apply. As for now you can choose b
 * English (me)
 * Spanish (me)
 * German (Andreas Hahn ([HerrZatacke](https://github.com/HerrZatacke)) and _Kuddel_ from the [Game Boy Camera Discord](http://gameboy.camera))
-* French ([Raphaël Boichot](https://github.com/Raphael-Boichot) 
+* French ([Raphaël Boichot](https://github.com/Raphael-Boichot))
 * Brazilian Portuguese ([Rafael Zenaro](https://github.com/zenaro147))
 
 Many thanks to the translators!
