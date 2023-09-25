@@ -7,7 +7,7 @@ You can select a save from the list to see the images it contains, and delete it
 <img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/28f99485-c419-41d4-805e-e78df57a3d5e" width="250"/>
 
 \
-If you press the **Delete** button a dialog will show up with the images in that save as a confirmation measure.
+If you press the **Delete sav** button a dialog will show up with the images in that save as a confirmation measure.
 
 <img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/2ea59bf7-b091-4c5d-be92-45b4dffe9f04" width="250"/>
 
