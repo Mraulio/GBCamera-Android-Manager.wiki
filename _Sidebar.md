@@ -1,4 +1,5 @@
-#Introduction
+##Introduction
+
 [Home](Home)
 
-#[Gallery](Gallery)
+##[Gallery](Gallery)
