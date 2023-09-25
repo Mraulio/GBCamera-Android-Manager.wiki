@@ -42,3 +42,6 @@ Shows or hides the Rotate button, which rotates an image 90º clockwise (more on
 
 ### Check for a valid .sav when importing/extracting
 This check for the _Magic_ bytes in a sav file. This is something you usually want, but you can disable it to import corrupted/glitched saves, saves from the development Game Boy Camera cart... 
+
+### Other
+At the bottom of the Settings there is a hint telling where the images/files are stored in your phone.
