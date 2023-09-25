@@ -1,6 +1,6 @@
 The settings tabs has several options to choose from, which are persistent between app sessions. The _show button_ options are there because not everyone will use the Print, _Paperize_ or Rotate options, and this helps having a less crammed UI.
 
-![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/59c0da24-fb99-4f89-9de9-41952db590b5)
+![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/edb72f79-55b9-4efe-ba9b-876b0dc89ef7)
 
 ### Export as TXT/PNG
 Sets the format in which the image from the gallery will be saved when downloading it.
@@ -26,16 +26,19 @@ Many thanks to the translators!
 You can help having other languages by editing and submitting the [strings.xml](https://github.com/Mraulio/GBCamera-Android-Manager/blob/main/app/src/main/res/values/strings.xml) file.
 
 ### Show Print Button
-Shows or hides the Print button from the Image dialog. This button prints to a real Game Boy Printer using an arduino board as an interface (more on [Gallery](Gallery)). Also compatible with [Arduino Gameboy Printer Emulator](https://github.com/mofosyne/arduino-gameboy-printer-emulator#download-via-android-app-and-use-the-arduino-as-a-generic-output-interface-for-the-game-boy-printer-external-project) starting version [V3.3.0](https://github.com/mofosyne/arduino-gameboy-printer-emulator/releases/tag/v3.3.0)
+Shows or hides the Print button from the Image dialog. This button prints to a real Game Boy Printer using an arduino board as an interface (more on [Gallery](Gallery)). Also compatible with [Arduino Gameboy Printer Emulator](https://github.com/mofosyne/arduino-gameboy-printer-emulator#download-via-android-app-and-use-the-arduino-as-a-generic-output-interface-for-the-game-boy-printer-external-project) starting version [V3.3.0](https://github.com/mofosyne/arduino-gameboy-printer-emulator/releases/tag/v3.3.0).
+
 ![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/b9209ab2-0ab6-4b7c-ab27-0ffa266c832e)
 
 ### Show Paperize Button
 Shows or hides the Paperize button, which _paperizes_ an image using Raphaël Boichot's [Gameboy Printer Paper Simulation](https://github.com/Raphael-Boichot/GameboyPrinterPaperSimulation#gameboy-printer-paper-simulation) (more on [Gallery](Gallery)).
-![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/33c32dd3-1c06-49ed-85a9-f70eba3f240d)
 
-### Check for a valid .sav when importing/extracting
+![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/33c32dd3-1c06-49ed-85a9-f70eba3f240d)
 
 ### Show Rotation button
 Shows or hides the Rotate button, which rotates an image 90º clockwise (more on [Gallery](Gallery)).
 
 ![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/9b1b740c-4d9f-49ec-9368-88e56aa658cb)
+
+### Check for a valid .sav when importing/extracting
+This check for the _Magic_ bytes in a sav file. This is something you usually want, but you can disable it to import corrupted/glitched saves, saves from the development Game Boy Camera cart... 
