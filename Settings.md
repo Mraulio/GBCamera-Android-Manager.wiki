@@ -1,0 +1,1 @@
+Place to explain the Settings Fragment
