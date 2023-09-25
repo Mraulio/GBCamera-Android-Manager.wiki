@@ -4,6 +4,6 @@
 ## [Palettes](Palettes)
 ## [Frames](Frames)
 ## [Import](Import)
-## [USB Serial](USB Serial)
-## [Save Manager](Save Manager)
+## [USB Serial](USB-Serial)
+## [Save Manager](Save-Manager)
 ## [Settings](Settings)
