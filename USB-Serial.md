@@ -31,13 +31,33 @@ You need an Arduino board flashed with the v3.3.0 or superior version of the [Ar
 
 Connect your arduino board to your phone using an OTG USB cable, open the app from the popup and go to the USB Serial tab. Select _Print to Arduino - GBP_.
 If your board is flashed with the [Arduino Printer Emulator](https://github.com/mofosyne/arduino-gameboy-printer-emulator) the Game Boy Printer must be connected to the Arduino board with the link cable and the printer must be turned **ON** so the board detects it and is put in _Printing interface_ mode. If printer is _OFF_ it won't print as the board will be in _Printer emulator_ mode. If you forgot to turn the printer ON you can just do it and reconnect the board, or just reset the arduino board.
-
-<img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/be8eca44-7457-4941-b4dd-25fa205657f1" width="300"/>
+As previously stated, you can only print a test banner here. Go to the [Gallery](Gallery) to print your images.
+<img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/be8eca44-7457-4941-b4dd-25fa205657f1" width="400"/>
 
 ## GBxCart
-If you own a [GBxCart](https://www.gbxcart.com/) device you can use this app to extract the camera cart RAM and get a .sav file containing the camera images. That save file will be stored in _Download/GBCamera Manager/Save dumps_. After the dump is completed the app will extract all images from the save, showing the actual images from the camera gallery. You can also select using the checkboxes to show the **_Last seen_** image from the sensor, which is also stored in the RAM, and the **_Deleted images_**, as the camera doesn't actually delete images until you overwrite them with another. Learn more about that [here](https://github.com/Raphael-Boichot/Inject-pictures-in-your-Game-Boy-Camera-saves#part-1-injecting-custom-pictures-into-the-save).
+If you own a [GBxCart](https://www.gbxcart.com/) device you can use this app to extract the camera cart RAM and get a .sav file containing the camera images. That save file will be stored in _Download/GBCamera Manager/Save dumps_. 
 
-Also if you own a custom camera flashcart with [Photo!](https://github.com/untoxa/gb-photo) ROM flashed into it you can extract the full 1MB ROM containing the 7 save banks. The files will be stored in _Download/GBCamera Manager/Photo ROM dumps/..._, creating a folder for each dump that contains the full 1MB file, and that file divided in the rom itself (first 128KB) and the valid save banks.
-After the dump is finished the app will extract all images contained in the available save banks, and you can add the images to the gallery or delete the whole dump folder if you want.
+### Usage 
 
+Connect your GBxCart to the phone using an USB OTG cable. Open the app from the popup, go to _USB Serial_ and select _GBxCart_.\
+The app automatically reads the cartridge's name. It will say something like GAMEBOYCAMERA. If it detects that the ROM is [Photo!](https://github.com/untoxa/gb-photo) a new button will appear to dump the full 1MB and extract the [save banks](https://github.com/untoxa/gb-photo#flash-storage).\
+You can manually read the ROM name by pressing the **Read ROM Name** button. This will help in cases that the cartridge is badly connected and you can't see the name or it's corrupted, so it's recommended that there is an adequate name read before reading the RAM (it will be corrupted surely).
 
+<img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/4e9419d8-9a2c-4b8a-8711-6fe81ae05ec2" width="300"/>
+<img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/008bc9ee-8548-4a1b-b94b-824a36cf236d" width="300"/>
+
+#### Reading and saving the RAM/ROM and getting the images.
+Press the **Read and Save RAM** button. The RAM extraction will begin and you will see a percentage. When it gets to 100% the save file is created and the app will extract all images from the it, showing the actual images from the camera gallery. You can also use the checkboxes to show the **_Last seen_** image from the sensor, which is also stored in the RAM, and the **_Deleted images_**, as the camera doesn't actually delete images until you overwrite them with another. Learn more about that [here](https://github.com/Raphael-Boichot/Inject-pictures-in-your-Game-Boy-Camera-saves#part-1-injecting-custom-pictures-into-the-save).\
+<img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/6a39b194-f876-4b62-9307-243dea088439" width="300"/>
+<img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/64a951cd-0ff5-414d-83cb-d860be1ae3f7" width="300"/>
+
+You can now add the images to the app's gallery using the green **Add images** button, or delete the save file using the red **Delete sav** button (in case it's corrupted or you just don't want to keep the file after adding the images to the gallery).
+
+Also if you own a custom camera flashcart with [Photo!](https://github.com/untoxa/gb-photo) ROM flashed into it you can extract the full 1MB ROM containing the 7 save banks using the **Dump full Photo! ROM** button (takes about 1 min or less). The files will be stored in _Download/GBCamera Manager/Photo ROM dumps/..._, creating a folder for each dump that contains the full 1MB file, and that file divided in the rom itself (first 128KB) and the valid save banks.\
+After the dump is finished the app will extract all images contained in the available save banks, and you can add the images to the gallery using the green **Add images** button or delete the whole dump folder if you want (like in case it's corrupted) using the red **Delete folder** button. You can also use the checkboxes here to show/hide the _Last seen_ or _Deleted_ images.
+\
+<img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/a4959482-2380-48c9-855c-dc2f5786eb99" width="300"/>
+<img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/af7f069b-d96d-4c99-96cf-6d0b0e0d2ee7" width="300"/>
+
+As always, if any image already exists in the app's gallery (checked by its identifier hash), it will appear with a red name and won't be added again to the gallery.\
+If you experience any problem with this please open an Issue or come discuss it on the [Discord](http://gameboy.camera/), not every combination of Android phone/Android version/GBxCart version has been tested.
