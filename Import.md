@@ -40,10 +40,9 @@ If a frame already exists (checked by the frame id), it will show with a red rec
 
 
 * Importing an image with the correct size (160x144 for regular frames, 160x224 for wild frames; upscaled images also work) and selecting the **_Add as frame_** checkbox, then pressing the **_Add frames_** button. That will show a dialog to set the new frame name.\
-
-![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/2ef32f94-65b6-4dae-a606-d0414d741c01)
-![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/cfe96013-b59d-40b1-bb58-fd438c7a2448)
-![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/21e2a1ff-abd4-4e15-9bc3-fad8dd18d9bd)
+<img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/2ef32f94-65b6-4dae-a606-d0414d741c01" width="250"/>
+<img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/cfe96013-b59d-40b1-bb58-fd438c7a2448" width="250"/>
+<img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/21e2a1ff-abd4-4e15-9bc3-fad8dd18d9bd" width="250"/>
 
 \
 You can see that the transparency is created if there was none. If the image had transparent pixels those will be kept. As the frames are applied as an overlay to the image, a transparency mask is created alongside the frame so the app can apply it properly.\
