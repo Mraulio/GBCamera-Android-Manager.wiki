@@ -1,7 +1,6 @@
 Here you can manage your palettes, creating new ones, deleting or exporting them. By default the app comes with several palettes that you can find [here](https://www.npmjs.com/package/gb-palettes)\
 You can see here the id of the palette under each one.\
-![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/a1413a9b-9bf8-4d2f-9d9e-60586dea2470)
-
+<img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/a1413a9b-9bf8-4d2f-9d9e-60586dea2470" width="300"/>
 ## Adding new palettes
 There are 2 ways of adding new palettes, showing a dialog:
 
@@ -40,4 +39,6 @@ You can export to _Download/GBCamera Manager/Palettes json_ a json file containi
 You can delete an existing palette by performing a _long press_ on it. A dialog will appear showing a delete message with the selected palette as a security measure. You can't delete default palettes.\
 ![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/4850d869-7dc1-4944-90e7-d9b04867f10f)
 \
-If a gallery image is using the deleted palette (either on the image itself or the frame), that image will be changed to the first **bw** palette. 
+If a gallery image is using the deleted palette (either on the image itself or the frame), that image will be changed to the first **bw** palette.\
+![ezgif com-optimize](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/932056b1-53c8-4772-b002-88528b0c865a)
+
