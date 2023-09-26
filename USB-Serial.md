@@ -1,10 +1,12 @@
 In this part of the app you have the USB connections functionalities. [Here](https://github.com/mik3y/usb-serial-for-android) you can find the library used for the usb serial communication.\
-![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/bda8a4c4-d24b-490a-90a2-8a1d0e2e83f9)
-\
+
 There are 3 USB related features:
 * Receiving tile data over an [Arduino Printer Emulator](https://github.com/mofosyne/arduino-gameboy-printer-emulator).
 * Printing to a real Game Boy Printer.
-* Extracting a save file from a camera using a [GBxCart](https://www.gbxcart.com/).
+* Extracting a save file from a camera using a [GBxCart](https://www.gbxcart.com/).\
+
+![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/bda8a4c4-d24b-490a-90a2-8a1d0e2e83f9)
+\
 
 ## Arduino Printer Emulator
 The [Arduino Printer Emulator](https://github.com/mofosyne/arduino-gameboy-printer-emulator) is probably the cheapest way of extracting images from a camera, and many other games, and fairly easy project to make and well documented (it was my first ever experience with an Arduino project, and my main way of extracting GB Camera images for a long time). As the name says it emulates being a Game Boy Printer, receiving the images data that you can decode later. 
