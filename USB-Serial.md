@@ -24,13 +24,15 @@ You have different buttons:
 
 
 ## Print to Arduino - GBP
-The functions in this tab are just for printing a test banner. You can print any image directly from the gallery.
+You can print any image to the real hardware, a Game Boy Printer. The functions in this tab are just for printing a test banner. 
+
 ### Usage
 You need an Arduino board flashed with the v3.3.0 or superior version of the [Arduino Printer Emulator](https://github.com/mofosyne/arduino-gameboy-printer-emulator) same as before, or you can also use the standalone [Printer interface](https://github.com/Mraulio/GBCamera-Android-Manager/blob/improv/resourcesGithub/Printer_interface.ino) by [Raphael Boichot](https://github.com/Raphael-Boichot). The link cable setup is the same for both.
 
-Connect your arduino board to your phone using an OTG USB cable, open the app from the popup and go to the USB Serial tab. 
-If your board is flashed with the [Arduino Printer Emulator](https://github.com/mofosyne/arduino-gameboy-printer-emulator) the Game Boy Printer must be connected to the Arduino board with the link cable and the printer must be turned **ON** so the board detects it and is put in _Printing interface_ mode. If printer is _OFF_ it won't print as the board will be in _Printer emulator_ mode. If you forgot to turn the printer ON you can just do it and reconnect the board, or just reset the arduino board
- Select _Print to Arduino - GBP_.
+Connect your arduino board to your phone using an OTG USB cable, open the app from the popup and go to the USB Serial tab. Select _Print to Arduino - GBP_.
+If your board is flashed with the [Arduino Printer Emulator](https://github.com/mofosyne/arduino-gameboy-printer-emulator) the Game Boy Printer must be connected to the Arduino board with the link cable and the printer must be turned **ON** so the board detects it and is put in _Printing interface_ mode. If printer is _OFF_ it won't print as the board will be in _Printer emulator_ mode. If you forgot to turn the printer ON you can just do it and reconnect the board, or just reset the arduino board.
+
+<img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/be8eca44-7457-4941-b4dd-25fa205657f1" width="300"/>
 
 ## GBxCart
 If you own a [GBxCart](https://www.gbxcart.com/) device you can use this app to extract the camera cart RAM and get a .sav file containing the camera images. That save file will be stored in _Download/GBCamera Manager/Save dumps_. After the dump is completed the app will extract all images from the save, showing the actual images from the camera gallery. You can also select using the checkboxes to show the **_Last seen_** image from the sensor, which is also stored in the RAM, and the **_Deleted images_**, as the camera doesn't actually delete images until you overwrite them with another. Learn more about that [here](https://github.com/Raphael-Boichot/Inject-pictures-in-your-Game-Boy-Camera-saves#part-1-injecting-custom-pictures-into-the-save).
