@@ -26,6 +26,18 @@ You will see:
 * Touching the color you want to change. That will open a Color Picker (using [this library](https://github.com/QuadFlask/colorpicker)). There you can select the desired color, press _OK_ to save it.\
 ![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/ebb0cd0c-27ab-4714-9448-64afdbd4a03b)
 
-Remember to change the new palette name, and press _Save_ to add it at the bottom of the list of palettes. Now you can use it on the gallery!
+Remember to change the new palette name, and press _Save_ to add it at the bottom of the list of palettes. Now you can use it on the gallery!\
+![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/96492e56-cedf-4734-a079-a2775bda6b5a)
+![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/60b73586-8c64-46f3-b820-b6b21301b7b0)
+
+
 If you don't want to save the palette just press outside the dialog or _back_ to close it.
 
+### Exporting the palettes
+You can export to _Download/GBCamera Manager/Palettes json_ a json file containing the palettes data. You can share it, import it in the [Import](Import) tab, or import it into the [web app](https://herrzatacke.github.io/gb-printer-web/#/palettes).
+
+### Deleting palettes
+You can delete an existing palette by performing a _long press_ on it. A dialog will appear showing a delete message with the selected palette as a security measure. You can't delete default palettes.\
+![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/4850d869-7dc1-4944-90e7-d9b04867f10f)
+\
+If a gallery image is using the deleted palette (either on the image itself or the frame), that image will be changed to the first **bw** palette. 
