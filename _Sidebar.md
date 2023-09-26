@@ -5,5 +5,8 @@
 ## [Frames](Frames)
 ## [Import](Import)
 ## [USB Serial](USB-Serial)
+#### [Arduino Printer Emulator](USB-Serial#arduino-printer-emulator)
+#### [Print to Arduino - GBP](USB-Serial#print-to-arduino---gbp)
+#### [GBxCart](USB-Serial#gbxcart)
 ## [Save Manager](Save-Manager)
 ## [Settings](Settings)
