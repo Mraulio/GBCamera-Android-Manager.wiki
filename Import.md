@@ -6,6 +6,7 @@ There are several ways of importing images into the app.
 ## Save file
 You can select a .sav file (128KB, regular Game Boy Camera save file). Using the **_Extract file_** button will extract the save file and show the available images. You can use the checkboxes to show the **_Last seen_** image from the sensor, which is also stored in the RAM, and the **_Deleted images_**, as the camera doesn't actually delete images until you overwrite them with another. Learn more about that [here](https://github.com/Raphael-Boichot/Inject-pictures-in-your-Game-Boy-Camera-saves#part-1-injecting-custom-pictures-into-the-save).\
 The _Last seen_ image will have a suffix telling so. Same will happen to the _Deleted_ images, which in addition will also show a red line crossing the image.
+
 ![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/1422279b-1241-48cd-9722-9d00914af370)
 ![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/bb51051d-adc3-41c5-84f0-ff64041d1682)
 
@@ -39,6 +40,7 @@ If a frame already exists (checked by the frame id), it will show with a red rec
 
 
 * Importing an image with the correct size (160x144 for regular frames, 160x224 for wild frames; upscaled images also work) and selecting the **_Add as frame_** checkbox, then pressing the **_Add frames_** button. That will show a dialog to set the new frame name.\
+
 ![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/2ef32f94-65b6-4dae-a606-d0414d741c01)
 ![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/cfe96013-b59d-40b1-bb58-fd438c7a2448)
 ![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/21e2a1ff-abd4-4e15-9bc3-fad8dd18d9bd)
