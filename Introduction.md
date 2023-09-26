@@ -1,1 +1,1 @@
-Welcome to the GBCamera-Android-Manager wiki!
+Here you will find the app's manual.
