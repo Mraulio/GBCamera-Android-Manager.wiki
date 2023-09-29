@@ -31,7 +31,7 @@ If there is any other color the image will be dithered. Only other valid case is
 
 ### Dithering and resizing images
 The app will automatically convert any image that doesn't meet the previous conditions.
-* If palette color is different it will be [dithered](https://github.com/Mraulio/GBCamera-Android-Manager/blob/a45e2281026a2bfc8a6bb4b2788363af6e1d53b1/app/src/main/java/com/mraulio/gbcameramanager/ui/importFile/ImageConversionUtils.java#L72) using the same pattern as the Game Boy Camera, using [4x4 Bayer dither matrix](https://herrzatacke.github.io/dither-pattern-gen/).
+* If palette color is different it will be [dithered](https://github.com/Mraulio/GBCamera-Android-Manager/blob/a45e2281026a2bfc8a6bb4b2788363af6e1d53b1/app/src/main/java/com/mraulio/gbcameramanager/ui/importFile/ImageConversionUtils.java#L72) with the same pattern as the Game Boy Camera, using [4x4 Bayer dither matrix](https://herrzatacke.github.io/dither-pattern-gen/).
 * If the size is not adequate the app will resize it to 160px width and multiple of 16px in height, cropping if necessary. If image width > height the image will be rotated for a better output. You can later rotate it in the gallery.
 
 <img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/8a0d7743-1c1f-4c36-8fcd-f88f8a09012b" width="400"/>
