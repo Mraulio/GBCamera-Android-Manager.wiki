@@ -27,7 +27,7 @@ You have different buttons:
 You can print any image to the real hardware, a Game Boy Printer. The functions in this tab are just for printing a test banner. 
 
 ### Usage
-You need an Arduino board flashed with the v3.3.0 or superior version of the [Arduino Printer Emulator](https://github.com/mofosyne/arduino-gameboy-printer-emulator) same as before, or you can also use the standalone [Printer interface](https://github.com/Mraulio/GBCamera-Android-Manager/blob/improv/resourcesGithub/Printer_interface.ino) by [Raphael Boichot](https://github.com/Raphael-Boichot). The link cable setup is the same for both.
+You need an Arduino board flashed with the v3.3.0 or superior version of the [Arduino Printer Emulator](https://github.com/mofosyne/arduino-gameboy-printer-emulator) same as before, or you can also use the standalone [Printer interface](https://github.com/Raphael-Boichot/PC-to-Game-Boy-Printer-interface/blob/main/Arduino_interface/Arduino_interface.ino) by [Raphael Boichot](https://github.com/Raphael-Boichot). The link cable setup is the same for both.
 
 Connect your arduino board to your phone using an OTG USB cable, open the app from the popup and go to the USB Serial tab. Select _Print to Arduino - GBP_.
 If your board is flashed with the [Arduino Printer Emulator](https://github.com/mofosyne/arduino-gameboy-printer-emulator) the Game Boy Printer must be connected to the Arduino board with the link cable and the printer must be turned **ON** so the board detects it and is put in _Printing interface_ mode. If the printer is _OFF_ it won't print as the board will be in _Printer emulator_ mode. If you forgot to turn the printer ON you can just do it and reconnect the board, or just reset the arduino board.
@@ -42,13 +42,13 @@ If you own a [GBxCart](https://www.gbxcart.com/) device you can use this app to 
 
 Connect your GBxCart to the phone using an USB OTG cable. Open the app from the popup, go to _USB Serial_ and select _GBxCart_.\
 The app automatically reads the cartridge's name. It will say something like GAMEBOYCAMERA. If it detects that the ROM is [Photo!](https://github.com/untoxa/gb-photo) a new button will appear to dump the full 1MB and extract the [save banks](https://github.com/untoxa/gb-photo#flash-storage).\
-You can manually read the ROM name by pressing the **Read ROM Name** button. This will help in cases that the cartridge is badly connected and you can't see the name or it's corrupted, so it's recommended that there is an adequate name read before reading the RAM (it will be corrupted surely).
+You can manually read the ROM name by pressing the **Read ROM Name** button. This will help in cases that the cartridge is badly connected and you can't see the name or it's corrupted, so it's recommended that there is an adequate name read before reading the RAM (corrupted name means corrupted extracted save file almost certainly).
 
 <img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/4e9419d8-9a2c-4b8a-8711-6fe81ae05ec2" width="300"/>
 <img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/008bc9ee-8548-4a1b-b94b-824a36cf236d" width="300"/>
 
 #### Reading and saving the RAM/ROM and getting the images.
-Press the **Read and Save RAM** button. The RAM extraction will begin and you will see a percentage. When it gets to 100% the save file is created and the app will extract all images from the it, showing the actual images from the camera gallery. You can also use the checkboxes to show the **_Last seen_** image from the sensor, which is also stored in the RAM, and the **_Deleted images_**, as the camera doesn't actually delete images until you overwrite them with another. Learn more about that [here](https://github.com/Raphael-Boichot/Inject-pictures-in-your-Game-Boy-Camera-saves#part-1-injecting-custom-pictures-into-the-save).\
+Press the **Read and Save RAM** button. The RAM extraction will begin and you will see a percentage. When it gets to 100% the save file is created and the app will extract all images from it, showing the actual images from the camera gallery. You can also use the checkboxes to show the **_Last seen_** image from the sensor, which is also stored in the RAM, and the **_Deleted images_**, as the camera doesn't actually delete images until you overwrite them with another. Learn more about that [here](https://github.com/Raphael-Boichot/Inject-pictures-in-your-Game-Boy-Camera-saves#part-1-injecting-custom-pictures-into-the-save).\
 <img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/6a39b194-f876-4b62-9307-243dea088439" width="300"/>
 <img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/64a951cd-0ff5-414d-83cb-d860be1ae3f7" width="300"/>
 
