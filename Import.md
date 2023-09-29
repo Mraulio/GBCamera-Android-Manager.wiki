@@ -14,7 +14,29 @@ Each image has an unique hash (SHA-256) assigned as an identifier, created with 
 
 ![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/e7eaa963-a2a4-4fa4-9dcc-0ce20685e7a8)
 
-## Image import
+## Direct image import
+You can import a _.png_ or _.jpg_ image of any size and colors. It will be transformed if necessary to fit the 160xXXX size (being the height multiple of 16). 
+### Values for a correct image import
+For an image to be imported "as is" it must must certain conditions:
+* The palette colors must be the same as the **bw** palette:
+```  
+"#ffffff"
+"#aaaaaa"
+"#555555"
+"#000000" 
+```
+If there is any other color the image will be dithered. Only other valid case is using totally transparent pixels when frame importing. If you try to add an image with transparency as an image and not as a frame it will fail.
+
+* The size of the image must be 160 or a multiple of it in width, and 16 or multiple in height (see below).
+
+### Dithering and resizing images
+The app will automatically convert any image that doesn't meet the previous conditions.
+* If palette color is different it will be dithered using the same pattern as the Game Boy Camera.
+* If the size is not adequate the app will resize it to 160px width and multiple of 16px in height, cropping if necessary.
+
+#### Importing images from your phone camera!
+Having the dithering and resizing methods implemented means that you can take a photo with your phone camera and them import it to this app's gallery. I'll probably add a tab in the app to do this directly in it, but in the meantime just use your regular camera app and then import.
+
 ## Images json
 You can import an images json file, created either on the [Gallery](Gallery) or on the [gallery web app](https://herrzatacke.github.io/gb-printer-web/#/import) with the _Export images_ buttons. Just select the file with the **_Select file_** button and extract it with the **_Extract file_** button. This will be slow depending on how many images the json has in it. When the extracting is done you will see all the images, and you can add them to the gallery using the **_Add images_** button.\
 The images will appear with the same settings as in the json (favourite filter, palette color, frame...).
