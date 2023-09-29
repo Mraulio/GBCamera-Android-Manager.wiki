@@ -28,6 +28,7 @@ Touching the pagination numbers opens a **Page selector**. Move it and press the
 
 ## Editing an image
 When touching an image a dialog will open, showing different options. Some buttons are not active by default, go to [Settings](Settings) to activate them.
+
 ![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/ee5650a4-62fb-4ca7-bb4e-3cb5d918e067)
 
 **1. Save.** Saves the image in the [selected format and size](Settings#export-as-txtpng), _.png_ or _.txt_
@@ -80,11 +81,22 @@ When touching an image a dialog will open, showing different options. Some butto
 
  * _Double tap_: Adds/Removes the **Favourite** tag. See below.
 
-### Multi-selecting
+## Multi-selection.
+You can select multiple images by performing a _long press_ on any image. 
 
 ## Printing to Game Boy Printer.
 
 ## Paperizing.
 
-## Tags
+## Deleting images.
+
+## Tags.
 * Favourite
+
+## Filtering images.
+
+## HDR!
+
+## GIF!
+
+## JSON Backup.
