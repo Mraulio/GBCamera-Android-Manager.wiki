@@ -27,12 +27,18 @@ For an image to be imported "as is" it must must certain conditions:
 ```
 If there is any other color the image will be dithered. Only other valid case is using totally transparent pixels when frame importing. If you try to add an image with transparency as an image and not as a frame it will fail.
 
-* The size of the image must be 160 or a multiple of it in width, and 16 or multiple in height (see below).
+* The size of the image must be 160px or a multiple of it in width, and 16px or multiple in height (see below).
 
 ### Dithering and resizing images
 The app will automatically convert any image that doesn't meet the previous conditions.
 * If palette color is different it will be dithered using the same pattern as the Game Boy Camera.
-* If the size is not adequate the app will resize it to 160px width and multiple of 16px in height, cropping if necessary.
+* If the size is not adequate the app will resize it to 160px width and multiple of 16px in height, cropping if necessary. If image width > height the image will be rotated for a better output. You can later rotate it in the gallery.
+
+<img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/8a0d7743-1c1f-4c36-8fcd-f88f8a09012b" width="400"/>
+<img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/574f694f-8c0d-4095-903a-fc0b24c571b1" width="100"/>
+<img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/d80b5320-2670-4108-a518-24ec476aa1b6" width="300"/>
+<img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/70fef035-2a92-4ef9-849f-3dae57ddcb74" width="400"/>
+
 
 #### Importing images from your phone camera!
 Having the dithering and resizing methods implemented means that you can take a photo with your phone camera and them import it to this app's gallery. I'll probably add a tab in the app to do this directly in it, but in the meantime just use your regular camera app and then import.
