@@ -81,8 +81,11 @@ When touching an image a dialog will open, showing different options. Some butto
 
  * _Double tap_: Adds/Removes the **Favourite** tag. See below.
 
-## Multi-selection.
-You can select multiple images by performing a _long press_ on any image. 
+## Selection Mode.
+You can select multiple images by performing a _long press_ on any image. A _Dark Blue_ border will surround the selected images and the **Back floating button** will show up. Once you are in selection mode you can tap any image and it will be also selected. You can also do a _long press_ on another image and every image between the first and that one will be selected.
+Press the **Back floating button** to exit selection mode.
+This mode is needed for other features like **Deleting**, making **HDR** or **GIF**, exporting a **JSON Backup or editing multiple image at once.
+
 
 ## Printing to Game Boy Printer.
 
@@ -95,8 +98,8 @@ You can select multiple images by performing a _long press_ on any image.
 
 ## Filtering images.
 
-## HDR!
+## Average (HDR)!
 
-## GIF!
+## Animate (GIF)!
 
 ## JSON Backup.
