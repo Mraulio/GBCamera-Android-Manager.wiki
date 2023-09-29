@@ -37,7 +37,7 @@ The app will automatically convert any image that doesn't meet the previous cond
 <img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/8a0d7743-1c1f-4c36-8fcd-f88f8a09012b" width="400"/>
 <img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/574f694f-8c0d-4095-903a-fc0b24c571b1" width="100"/>
 <img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/d80b5320-2670-4108-a518-24ec476aa1b6" width="300"/>
-<img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/70fef035-2a92-4ef9-849f-3dae57ddcb74" width="350"/>
+<img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/70fef035-2a92-4ef9-849f-3dae57ddcb74" width="500"/>
 
 
 #### Importing images from your phone camera!
