@@ -15,9 +15,9 @@ Each image has an unique hash (SHA-256) assigned as an identifier, created with 
 ![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/e7eaa963-a2a4-4fa4-9dcc-0ce20685e7a8)
 
 ## Direct image import
-You can import a _.png_ or _.jpg_ image of any size and colors. It will be transformed if necessary to fit the 160xXXX size (being the height multiple of 16). 
+You can import a _.png_ or _.jpg_ image of any size and colors. It will be transformed if necessary to GB Camera style.
 ### Values for a correct image import
-For an image to be imported "as is" it must must certain conditions:
+For an image to be imported "as is" it must meet certain conditions:
 * The palette colors must be the same as the **bw** palette:
 ```  
 "#ffffff"
@@ -37,11 +37,12 @@ The app will automatically convert any image that doesn't meet the previous cond
 <img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/8a0d7743-1c1f-4c36-8fcd-f88f8a09012b" width="400"/>
 <img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/574f694f-8c0d-4095-903a-fc0b24c571b1" width="100"/>
 <img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/d80b5320-2670-4108-a518-24ec476aa1b6" width="300"/>
-<img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/70fef035-2a92-4ef9-849f-3dae57ddcb74" width="500"/>
+
+![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/70fef035-2a92-4ef9-849f-3dae57ddcb74)
 
 
 #### Importing images from your phone camera!
-Having the dithering and resizing methods implemented means that you can take a photo with your phone camera and them import it to this app's gallery. I'll probably add a tab in the app to do this directly in it, but in the meantime just use your regular camera app and then import.
+Having the dithering and resizing methods implemented means that you can take a photo with your phone camera and then import it to this app's gallery. I'll probably add a tab in the app to do this directly in it, but in the meantime just use your regular camera app and then import.
 
 ## Images json
 You can import an images json file, created either on the [Gallery](Gallery) or on the [gallery web app](https://herrzatacke.github.io/gb-printer-web/#/import) with the _Export images_ buttons. Just select the file with the **_Select file_** button and extract it with the **_Extract file_** button. This will be slow depending on how many images the json has in it. When the extracting is done you will see all the images, and you can add them to the gallery using the **_Add images_** button.\
