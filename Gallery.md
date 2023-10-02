@@ -126,6 +126,10 @@ On the _Menu_ there is an option to **Filter favorites**. If active you can remo
 ![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/73d4d749-37fa-4ee4-b54e-264615722e8c)
 
 ## Printing to Game Boy Printer.
+You can print any image to a real Game Boy Printer. Go to the USB Serial [wiki](https://github.com/Mraulio/GBCamera-Android-Manager/wiki/USB-Serial#print-to-arduino---gbp) to learn how to connect it. Once the Arduino board and the printer are connected properly, you can use the **Print** button to send the data to the printer.
+
+You will
+
 
 ## Paperizing.
 This feature implements the [Gameboy Printer Paper simulator by Raphaël Boichot](https://github.com/Raphael-Boichot/GameboyPrinterPaperSimulation). 
