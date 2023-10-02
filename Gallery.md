@@ -126,7 +126,7 @@ On the _Menu_ there is an option to **Filter favorites**. If active you can remo
 ![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/73d4d749-37fa-4ee4-b54e-264615722e8c)
 
 ## Printing to Game Boy Printer.
-You can print any image to a real Game Boy Printer. Go to the USB Serial [wiki](https://github.com/Mraulio/GBCamera-Android-Manager/wiki/USB-Serial#print-to-arduino---gbp) to learn how to connect it. Once the Arduino board and the printer are connected properly, you can use the **Print** button to send the data to the printer.
+You can print any image to a real Game Boy Printer. Go to the USB Serial [wiki](https://github.com/Mraulio/GBCamera-Android-Manager/wiki/USB-Serial#print-to-arduino---gbp) to learn how to connect it. Once the Arduino board and the printer are properly connected, you can use the **Print** button to send the data to the printer. Multi printing is also available.
 
 A window will appear showing some debug messages like the number of images to print and prints needed. Also the GB Printer response bytes will be written on the screen. If everything is fine you will see a similar output to this one (with 81, 00...). If not check below for the possible errors and how to fix them.
 
@@ -148,7 +148,7 @@ If the printer response bytes are not the previous ones then you may have differ
 ## Paperizing.
 This feature implements the [Gameboy Printer Paper simulator by Raphaël Boichot](https://github.com/Raphael-Boichot/GameboyPrinterPaperSimulation). 
 
-Use the **Paperize** button and a new window will appear. You will see 6 default colors, a _Custom Paper color_ image (if selected you can tap on it again to open a color selector). Press the **Process/Print** button (translation depends on the app's version) and after some loading time the processed image will show with an animation. You can then save it to _Pictures/GBCamera Manager_.
+Use the **Paperize** button and a new window will appear. You will see 6 default colors, a _Custom Paper color_ image (if selected you can tap on it again to open a color selector). Press the **Process/Print** button (translation depends on the app's version) and after some loading time the processed image will show with an animation. You can then save it to _Pictures/GBCamera Manager_. This feature is not available on multi selection right now as it's very slow.
 
 By default the paper simulator shows as a real Game Boy Printer print, with the serrated borders. If you only want the image check the **Only image** checkbox.
 
