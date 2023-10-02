@@ -141,8 +141,22 @@ By default the paper simulator shows as a real Game Boy Printer print, with the 
 ![ezgif com-resize](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/b736c120-2356-4c3f-8794-96e899de6f5c)
 
 ## Average (HDR)!
+This feature combines does an average of the color on every pixel of the selected images.
+Select the images you want to average, go to the _Menu_ and select **Average**. All selected images must have the same size for this to work, or else a toast with an error will appear.
+
+![average_gif_git](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/1ba70428-4c9e-44d4-be32-3f6e6ce4fe9e)
+<img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/b3a56a35-4ec1-4616-aef0-b0956042fbc9" width="500"/>
+
+You can then save it to _Pictures/GBCamera Manager_. You can crop the frame out when saving by checking the **Crop** checkbox.
 
 ## Animate (GIF)!
+You can do animations with the selected images, that will be saved as a _.gif_ file into _Pictures/GBCamera Manager_.
+Select the images you want to animate, go to _Menu_ and press **Animate**.
+
+A new window will appear after loading the animation. You will see it and reprocess it. You have different options, like **Loop** and a scrollbar with the desired **FPS** (from 1 to 30 fps). Press the **Reload** button to reprocess the animation, or the **Save** button to save it.
+
+![gif_git_](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/da646099-3b16-4b01-9c1d-68e0fdc930de)
+<img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/db162230-25e7-43c4-b31e-9df646e4d115" width="500"/>
 
 ## JSON Backup.
 
