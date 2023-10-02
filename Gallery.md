@@ -115,6 +115,10 @@ You can delete images by selecting them, going to the _Menu_ and selecting **DEL
 ## Tags.
 Tags are still WIP, and only one is available, the **Favourite** tag. If you [import](import) a json file from the gallery web app the imported tags will still be stored internally, but right now you can't access them.
 
+### Adding/removing the Favourite tag.
+Open an image (also works on multi selection) and double tap it. A _pink_ frame will show that the image has the tag active. Double tap again to remove the tag.
+
+![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/e03a5f33-5716-46f3-b280-107092da7c95)
 
 ## Filtering images.
 On the _Menu_ there is an option to **Filter favorites**. If active you can remove the filter on the same place.
@@ -124,6 +128,17 @@ On the _Menu_ there is an option to **Filter favorites**. If active you can remo
 ## Printing to Game Boy Printer.
 
 ## Paperizing.
+This feature implements the [Gameboy Printer Paper simulator by Raphaël Boichot](https://github.com/Raphael-Boichot/GameboyPrinterPaperSimulation). 
+
+Use the **Paperize** button and a new window will appear. You will see 6 default colors, a _Custom Paper color_ image (if selected you can tap on it again to open a color selector). Press the **Process/Print** button (translation depends on the app's version) and after some loading time the processed image will show with an animation. You can then save it to _Pictures/GBCamera Manager_.
+
+By default the paper simulator shows as a real Game Boy Printer print, with the serrated borders. If you only want the image check the **Only image** checkbox.
+
+<img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/4f54baae-b93f-4533-af22-4da14ce39cd5" width="300"/>
+<img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/17ca55e2-0189-4635-aa54-54376c7891ed" width="300"/>
+<img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/3b1167fc-274a-4578-9146-ea4866f91763" width="300"/>
+
+![ezgif com-resize](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/b736c120-2356-4c3f-8794-96e899de6f5c)
 
 ## Average (HDR)!
 
