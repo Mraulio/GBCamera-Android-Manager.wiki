@@ -31,7 +31,7 @@ When touching an image a dialog will open, showing different options. Some butto
 
 ![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/ee5650a4-62fb-4ca7-bb4e-3cb5d918e067)
 
-**1. Save.** Saves the image in the [selected format and size](Settings#export-as-txtpng), _.png_ or _.txt_
+**1. Save.** Saves the image in the [selected format and size](Settings#export-as-txtpng), _.png_ (_Pictures/GBCamera Manager_) or _.txt_ (_Download/GBCamera Manager/Hex images_).
 
 **2. Share.** Shares the image in _.png_, in the selected export size.
 
@@ -84,12 +84,9 @@ When touching an image a dialog will open, showing different options. Some butto
 ## Selection Mode.
 You can select multiple images by performing a _long press_ on any image. A _Dark Blue_ border will surround the selected images and the **Back floating button** will show up. Once you are in selection mode you can tap any image to select/unselect it. You can also do a _long press_ on another image and every image between the first and that one will be selected. The text on top will tell you the number of images selected.
 
-![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/10f41fb2-9d7f-46a4-8607-f5e93b43c0b7)
-
-
 Press the **Back floating button** to exit selection mode.
-![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/840ac3f1-56e3-4a2e-8065-242e8bee150d)
 
+![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/aa3203ef-af0f-40c7-ad50-108b894e28d0)
 
 This mode is needed for other features like **Deleting**, making **HDR** or **GIF**, exporting a **JSON Backup** or editing multiple images at once.
 
@@ -99,20 +96,40 @@ You can access the _Menu_ with the 3 dots on the to right of the Gallery. There 
 ![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/c58a254d-82f7-4295-b424-ea60241561c3)
 ![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/a53ce747-54c5-43b3-bcad-b9c047efa323)
 
+## Editing and sharing multiple images.
+If there are 2 or more images selected you can go to the _Menu_ and select **Edit selected**. The window will open as before, but showing the list of selected images below the image.
+
+You can change the showing image by selecting the desired image. The selected palettes, frames or other settings will change accordingly to the selected image.
+
+Any change you do in this mode will apply to all the selected images. You can also download, share or print all images at once with the respective buttons.
+
+<img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/bf13964d-74f0-4315-a0f6-4fee1a6e2791" width="300"/>
+<img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/b26ddc43-fb2e-4d49-bd32-c380a72372ce" width="300"/>
+<img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/7b47de1a-02a9-4c4b-b9e3-3cd183b2fe7f" width="300"/>
+
+## Deleting images.
+You can delete images by selecting them, going to the _Menu_ and selecting **DELETE**. A window will appear, showing the selected images as a security measure before confirming.
+
+![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/ba117609-3f94-4eb5-909e-667391a3c837)
+
+## Tags.
+Tags are still WIP, and only one is available, the **Favourite** tag. If you [import](import) a json file from the gallery web app the imported tags will still be stored internally, but right now you can't access them.
+
+
+## Filtering images.
+On the _Menu_ there is an option to **Filter favorites**. If active you can remove the filter on the same place.
+
+![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/73d4d749-37fa-4ee4-b54e-264615722e8c)
 
 ## Printing to Game Boy Printer.
 
 ## Paperizing.
-
-## Deleting images.
-You can delete images by selecting them 
-## Tags.
-* Favourite
-
-## Filtering images.
 
 ## Average (HDR)!
 
 ## Animate (GIF)!
 
 ## JSON Backup.
+
+You can make a **Json Backup** selecting that option on the _Menu_ when you have one or more images selected.
+It will create a .json file inside _Download/GBCamera Manager/Images json/_, which contains all the images data (palette, frame, rotation, tag...) and you can import in the [Import](Import) tab or into the [gallery web app[(https://herrzatacke.github.io/gb-printer-web/#/gallery/).
