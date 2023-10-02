@@ -39,8 +39,8 @@ When touching an image a dialog will open, showing different options. Some butto
 
 **4. Show frames/palettes.** Changes between the Palette or Frame selector below.
 
-![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/00732e7e-e642-46bc-ac70-fea4e84c6b41)
-![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/dd55aa0f-21d6-42de-8db4-3142120ff19c)
+<img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/00732e7e-e642-46bc-ac70-fea4e84c6b41" width="350"/>
+<img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/dd55aa0f-21d6-42de-8db4-3142120ff19c" width="350"/>
 
 **5. Frame palette edit mode.** Activate it to edit the _Frame_ palette colors and invert settings. While it's active the palette of the actual image and the frame can be different. If not active the image palette will be the one showing.
 
@@ -82,9 +82,22 @@ When touching an image a dialog will open, showing different options. Some butto
  * _Double tap_: Adds/Removes the **Favourite** tag. See below.
 
 ## Selection Mode.
-You can select multiple images by performing a _long press_ on any image. A _Dark Blue_ border will surround the selected images and the **Back floating button** will show up. Once you are in selection mode you can tap any image and it will be also selected. You can also do a _long press_ on another image and every image between the first and that one will be selected.
+You can select multiple images by performing a _long press_ on any image. A _Dark Blue_ border will surround the selected images and the **Back floating button** will show up. Once you are in selection mode you can tap any image to select/unselect it. You can also do a _long press_ on another image and every image between the first and that one will be selected. The text on top will tell you the number of images selected.
+
+![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/10f41fb2-9d7f-46a4-8607-f5e93b43c0b7)
+
+
 Press the **Back floating button** to exit selection mode.
-This mode is needed for other features like **Deleting**, making **HDR** or **GIF**, exporting a **JSON Backup or editing multiple image at once.
+![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/840ac3f1-56e3-4a2e-8065-242e8bee150d)
+
+
+This mode is needed for other features like **Deleting**, making **HDR** or **GIF**, exporting a **JSON Backup** or editing multiple images at once.
+
+## Menu.
+You can access the _Menu_ with the 3 dots on the to right of the Gallery. There are several options you can access from there.
+
+![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/c58a254d-82f7-4295-b424-ea60241561c3)
+![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/a53ce747-54c5-43b3-bcad-b9c047efa323)
 
 
 ## Printing to Game Boy Printer.
@@ -92,7 +105,7 @@ This mode is needed for other features like **Deleting**, making **HDR** or **GI
 ## Paperizing.
 
 ## Deleting images.
-
+You can delete images by selecting them 
 ## Tags.
 * Favourite
 
