@@ -128,8 +128,22 @@ On the _Menu_ there is an option to **Filter favorites**. If active you can remo
 ## Printing to Game Boy Printer.
 You can print any image to a real Game Boy Printer. Go to the USB Serial [wiki](https://github.com/Mraulio/GBCamera-Android-Manager/wiki/USB-Serial#print-to-arduino---gbp) to learn how to connect it. Once the Arduino board and the printer are connected properly, you can use the **Print** button to send the data to the printer.
 
-You will
+A window will appear showing some debug messages like the number of images to print and prints needed. Also the GB Printer response bytes will be written on the screen. If everything is fine you will see a similar output to this one (with 81, 00...). If not check below for the possible errors and how to fix them.
 
+<img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/258b5fde-a71f-4671-a8dc-2922051358cd" width="350"/>
+
+![print_gif_git](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/9e3e6a9d-5a51-471c-8494-04ec1e7eceb4)
+
+### Possible errors.
+If the printer response bytes are not the previous ones then you may have different problems:
+
+* Arduino board not in Printer interface mode. A message similar to this one means that if you are using the _Printer Emulator_ code in your Arduino, it is not in the _Printer interface mode_ needed for this feature. check that your GB Printer is ON and reset your Arduino board or reconnect it.
+
+<img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/73c286ae-1175-487b-af01-173af5f140bc" width="350"/>
+
+* Printer is not well connected/other. If you receive _FF_ as response bytes your printer may not be properly connected, or busy. Check your link cable and try again.
+
+<img src="https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/00014fc0-9779-4fab-803f-641227e7e12e" width="350"/>
 
 ## Paperizing.
 This feature implements the [Gameboy Printer Paper simulator by Raphaël Boichot](https://github.com/Raphael-Boichot/GameboyPrinterPaperSimulation). 
