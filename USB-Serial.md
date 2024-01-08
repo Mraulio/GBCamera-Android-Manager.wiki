@@ -3,7 +3,7 @@ In this part of the app you have the USB connections functionalities. [Here](htt
 There are 3 USB related features:
 * Receiving tile data over an [Arduino Printer Emulator](https://github.com/mofosyne/arduino-gameboy-printer-emulator).
 * Printing to a real Game Boy Printer.
-* Extracting a save file from a camera using a [GBxCart](https://www.gbxcart.com/).
+* Extracting a save file from a camera using a [GBxCart](https://www.gbxcart.com/).*
 
 ![imagen](https://github.com/Mraulio/GBCamera-Android-Manager/assets/12874082/bda8a4c4-d24b-490a-90a2-8a1d0e2e83f9)\
 **IMPORTANT**: you must open the app from the popup when connecting the usb device to your phone to create the connection.
@@ -62,3 +62,5 @@ After the dump is finished the app will extract all images contained in the avai
 
 As always, if any image already exists in the app's gallery (checked by its identifier hash), it will appear with a red name and won't be added again to the gallery.\
 If you experience any problem with this please open an Issue or come discuss it on the [Discord](http://gameboy.camera/), not every combination of Android phone/Android version/GBxCart version has been tested.
+
+*There is a problem more likely to appear on newer/faster phones, getting some corruption in the extracted data. Working on fixing that.
